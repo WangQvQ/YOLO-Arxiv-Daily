@@ -14,7 +14,51 @@
 
 ## 📑 论文列表
 
-> ### 1. Generalization of Text Line Segmentation for HTR in Historical Documents
+> ### 1. RF\-Florence: Unified RF Detection and Physical Grounding with a Foundation Model
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-11-22 |
+> | 👤 作者 | Mu Jia |
+>
+> **📄 英文摘要：**
+> Reliable signal detection is essential for spectrum sharing and intelligent sensing in sixth\-generation \(6G\) wireless networks. Wideband radio\-frequency \(RF\) monitoring must locate emissions and identify those satisfying waveform\-family and physical constraints. The latter task, physical grounding, requires query meaning to agree with measurable signal attributes. RF\-Florence unifies three tasks\-\-\-full\-scene detection, physical grounding, and supplied\-region recognition\-\-\-through a shared pretrained foundation model. Calibrated spectrograms connect localization coordinates to time and frequency, while common event targets and explicit predicates align task outputs with requests. On synthetic mixtures with family\-\-attribute combinations withheld from training, structured queries improve mean grounding F1 by 7.66 percentage points over natural language. Under the tested two\-path channel, direct grounding with structured queries exceeds a You Only Look Once \(YOLO\) detector followed by rule\-based filtering by 3.44 points in mean F1. These results show the value of aligning query expressions with the signal families and physical variables that define the requested event set.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2611.29496v1)
+
+---
+
+> ### 2. PruneNAS: Constraint Aware Neural Architecture Search based Pruning
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-11-21 |
+> | 👤 作者 | Sudhakar Sah |
+>
+> **📄 英文摘要：**
+> Neural Architecture Search \(NAS\) has achieved state\-of\-the\-art performance across diverse tasks, but its high computational cost remains a major barrier. We introduce PruneNAS, a novel framework that integrates structured pruning into NAS to efficiently explore high\-performing architectures while leveraging pretrained models. Unlike conventional NAS methods that train each candidate from scratch, PruneNAS generates a candidate pool by pruning pretrained networks at multiple granularity levels and formulates the selection as a global optimization problem using training\-free importance metrics. This approach enables rapid evaluation of candidate architectures under strict resource constraints, dramatically reducing search time from hundreds of GPU hours to mere minutes. Experiments on standard benchmarks demonstrate that PruneNAS discovers compact, high\-accuracy architectures that nearly halve the computational cost \(MACs\) of prior methods on ResNet\-50, while also showing strong generalization on object detection tasks with YOLO. Our method bridges structured pruning and NAS, offering a practical solution for resource\-constrained model deployment.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2611.28964v1)
+
+---
+
+> ### 3. Ref\-YOLO\-World: Decoupling Text\-Side Computation for Efficient Referring Expression Comprehension on Edge Devices
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-11-20 |
+> | 👤 作者 | Yuki Aoki |
+>
+> **📄 英文摘要：**
+> Many high\-accuracy referring expression comprehension \(REC\) methods produce image\-dependent multimodal representations. These representations must be recomputed for every video frame, even when the referring expression remains unchanged. Fast open\-vocabulary detectors such as YOLO\-World instead pre\-encode text once and reuse it throughout the stream. However, encoding each referring expression as a single embedding prevents explicit token\-level correspondence. We propose Ref\-YOLO\-World, which separates text\-side computation that depends only on the referring expression from image processing and reuses its outputs across frames. Two lightweight modules inject cached per\-token text features into YOLO\-World's detection path. Ref\-YOLO\-World achieves 81.29% Acc@0.5 on RefCOCOg val, the highest among REC models with a decoupled text branch, and consistently outperforms a fine\-tuned YOLO\-World. Precomputation reduces per\-image inference time by 18.5%, yielding 47.0 FPS. A Core ML version runs at 15.73 FPS on an iPhone 15 Pro, demonstrating efficient on\-device REC. Code is available at https://github.com/sakusaku3939/Ref\-YOLO\-World.
+>
+> **💻 代码链接：** https://github.com/sakusaku3939/Ref-YOLO-World.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2611.27756v1)
+
+---
+
+> ### 4. Generalization of Text Line Segmentation for HTR in Historical Documents
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,7 +72,7 @@
 
 ---
 
-> ### 2. Enhancing Active Learning Performance with Initial Data Selection Based on Foundation Models
+> ### 5. Enhancing Active Learning Performance with Initial Data Selection Based on Foundation Models
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -41,48 +85,6 @@
 > **💻 代码链接：** https://github.com/Mhrshd-fllh/ALBoost-FM
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2611.24384v1)
-
----
-
-> ### 3. UnrealEvent: Synthetic Dataset Generation and Annotation for Event\-Based Vision
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-11-17 |
-> | 👤 作者 | Yentel Schoovaerts |
->
-> **📄 英文摘要：**
-> Event\-based cameras provide high temporal resolution, low power consumption, and a high dynamic range, but progress in event\-based object detection remains constrained by the scarcity of annotated training data. To solve this issue, this paper introduces the tool UnrealEvent, a synthetic dataset\-generation pipeline implemented in Unreal Engine 5.5. The pipeline combines a V2E\-inspired event\-frame generator with EasySynth semantic\-rendering passes, allowing rendered level sequences to be converted into paired event representations and YOLO\-format bounding\-box annotations without manual labeling. Events are generated from per\-pixel log\-luminance differences between consecutive frames, with contrast thresholds sampled independently from a normal distribution to emulate the fabrication\-induced threshold mismatch of real sensors. Using this pipeline, we provide a synthetic dataset and evaluate YOLOv8 detectors under synthetic, zero\-shot real, and real fine\-tuning training on eTraM. The results show strong in\-domain synthetic performance but a substantial synthetic\-to\-real gap, especially for pedestrians. Fine\-tuning on a small real subset improves real\-domain performance, while the remaining gap highlights the importance of asset diversity and sensor calibration.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2611.23078v1)
-
----
-
-> ### 4. RoadAnnoter: An AI\-Assisted Desktop Tool for Semantic Segmentation Annotation of Road\-Scene Images
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-11-17 |
-> | 👤 作者 | Nazmul Haque |
->
-> **📄 英文摘要：**
-> Accurate semantic segmentation of road\-scene images is essential for road safety research; however, polygon\-level annotation remains labor\-intensive and limits labelled dataset development. This study presents RoadAnnoter v1.0, an open\-source desktop application integrating six human\-in\-the\-loop annotation modes: manual polygon delineation, SAM Prompt, Smart Select, Edge Fill, pretrained semantic segmentation using Cityscapes\-trained SegFormer models, and task\-specific segmentation using TinySegNet, a lightweight MobileNetV3\-Small\-based network trained with accumulated annotator\-generated labels. SAM\-based modes use promptable segmentation with SAM and MobileSAM, while Edge Fill combines Canny edge detection with colour\-similarity\-based flood filling in CIELAB colour space. SegFormer generates suggestions for common road\-scene categories, whereas TinySegNet supports adaptation to project\-specific features through iterative training. All six modes use a shared mask\-to\-polygon pipeline comprising morphological processing, Gaussian smoothing, contour extraction, and Douglas\-Peucker simplification; annotations are exported in YOLO segmentation format. RoadAnnoter was used to annotate Google Street View images from recorded road accident locations in Bangladesh for a vision\-language model\-based investigation of free\-flow speed estimation. Qualitative assessment across representative scenes demonstrated the complementary applicability of the annotation modes to diverse feature geometries. Visual comparison with Roboflow indicated similar qualitative boundary characteristics for principal road\-scene regions, although no quantitative accuracy assessment was conducted. RoadAnnoter provides a locally operated framework for developing road\-scene segmentation datasets for transportation engineering and road safety research.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2611.22884v1)
-
----
-
-> ### 5. Technical Report of Mobile Manipulator Robot for Industrial Environments
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-11-17 |
-> | 👤 作者 | Aria Dadnavi |
->
-> **📄 英文摘要：**
-> This paper presents the design and implementation of Auriga Robotics' mobile manipulator robot, developed at the Robotics and Intelligent Automation Laboratory, Department of Electrical Engineering, Shahid Beheshti University. Hereafter, this platform is referred to as the @Work Robot. The robot targets industrial tasks, with an emphasis on improving efficiency in repetitive or hazardous work environments. It uses a 4\-wheel Mecanum drive for omnidirectional movement and a 5\-degree\-of\-freedom manipulator arm with a 3D\-printed gripper for object handling and navigation. The electronics consist of custom PCB boards built around ESP32 microcontrollers, together with an NVIDIA Jetson Orin NX that handles high\-level processing and real\-time system control. On the software side, Hector SLAM provides mapping and localization, A\* handles path planning, and YOLO performs real\-time object detection. These modules draw on fused sensor data to deliver robust navigation and reliable collision avoidance. Overall, the system shows effective hardware\-software integration, with consistent performance in autonomous navigation, object handling, and task execution in industrial\-like settings.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2611.22852v1)
 
 ---
 
