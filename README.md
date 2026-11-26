@@ -14,7 +14,21 @@
 
 ## 📑 论文列表
 
-> ### 1. RF\-Florence: Unified RF Detection and Physical Grounding with a Foundation Model
+> ### 1. Ask to Land: Learning a Mask\-Conditioned Open\-Vocabulary Landing Policy via Differentiable Physics
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-11-25 |
+> | 👤 作者 | Fangyu Sun |
+>
+> **📄 英文摘要：**
+> Existing drone landing systems, whether model\-based or learning\-based, typically rely on predefined visual markers \(e.g., ArUco tags\) or are trained for specific platform categories, and often assume structured target motion. Recent open\-vocabulary studies enable text\-prompted target selection, but integrating this capability with learned closed\-loop landing control remains underexplored. To this end, we present textit\{Ask to Land\}, a mask\-conditioned framework that enables a quadrotor to land on various platforms described by a user in natural language, including randomly moving platforms. The core of our approach is the integration of a frozen state\-of\-the\-art open\-vocabulary perception frontend \(YOLO\-World with MobileSAM\) and a control policy learned by differentiable physics. By providing real\-time, task\-agnostic semantic segmentation masks as policy inputs, our framework enables the drone to land on prompt\-selected targets without target\-specific fine\-tuning while continuously tracking dynamic target motion during descent. The frozen frontend processes the prompt, while the policy receives the mask without text embeddings or category labels. To efficiently optimize the control policy, we leverage differentiable physics learning via Backpropagation\-Through\-Time \(BPTT\), and employ a carefully designed reward that enforces visual alignment with the landing target and altitude\-adaptive descent speed, together with stable control. Real\-world deployments validate that our approach achieves landings on diverse user\-specified objects, including static and moving platforms.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2611.34020v1)
+
+---
+
+> ### 2. RF\-Florence: Unified RF Detection and Physical Grounding with a Foundation Model
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,7 +42,7 @@
 
 ---
 
-> ### 2. PruneNAS: Constraint Aware Neural Architecture Search based Pruning
+> ### 3. PruneNAS: Constraint Aware Neural Architecture Search based Pruning
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -42,7 +56,7 @@
 
 ---
 
-> ### 3. Ref\-YOLO\-World: Decoupling Text\-Side Computation for Efficient Referring Expression Comprehension on Edge Devices
+> ### 4. Ref\-YOLO\-World: Decoupling Text\-Side Computation for Efficient Referring Expression Comprehension on Edge Devices
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -58,7 +72,7 @@
 
 ---
 
-> ### 4. Generalization of Text Line Segmentation for HTR in Historical Documents
+> ### 5. Generalization of Text Line Segmentation for HTR in Historical Documents
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -69,22 +83,6 @@
 > In this paper we investigate the generalization capability of state\-of\-the\-art object detection models \(Hi\-SAM, YOLO, and RT\-DETR\) for the automatic segmentation of text lines in historical documents. Generalization is needed because it is not practical for museums and archives to produce large amounts of labeled samples for each new collection. We also evaluate the few\-shot setting by fine\-tuning the networks with only a small number of training samples per target dataset. To this end, we use nine different datasets that differ significantly in visual layout and language. Additionally, we discuss why mean average precision \(mAP\), a classic evaluation metric for object detection, is insufficient for assessing the quality of a text line segmentation model. Depending on the dataset, our CRNN models achieve character error rates \(CER\) ranging from 2.48% to 7.07% per page for the segmented text lines. This is sufficient for reading comprehension and simple text searches. Finally, we quantify the resource and time requirements of training and inference in different use case settings. This forms the basis for more informed decisions about model and hardware choices based on available resources.
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2611.24726v1)
-
----
-
-> ### 5. Enhancing Active Learning Performance with Initial Data Selection Based on Foundation Models
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-11-18 |
-> | 👤 作者 | Mohammad Mirzaee |
->
-> **📄 英文摘要：**
-> In active object detection, selecting the initial labeled pool is essential, especially in complex datasets with expensive labeling and low resource budget. This study presents an active learning framework designed to optimize the initial training cycle of active learning for the object detection task. Our approach diverges from traditional methods by utilizing feature\-based clustering from the YOLO\-World model and refining images based on objectness scores rather than relying on uncertainty sampling in the initial cycle. This approach focuses on finding samples with various features and emphasizes training in areas where the foundation model is most confident. Doing so helps the model better understand different types of objects. For subsequent cycles, we employ a consistency\-based sampling technique to maintain the robustness of the training process. To evaluate our method, we use two complex datasets called Aquarium and NWPU VHR\-10, which are well known for their diverse object sizes and challenging conditions. In the NWPU dataset, our method increases mAP50 by an average of 6.6% in image\-based evaluation. Moreover, the image refinement method shows an improvement of approximately 11% in object\-based evaluation. The results show improvements in model performance and labeling time, demonstrating the advantages of using foundation models in early cycles of active learning. An implementation of the algorithm is available at https://github.com/Mhrshd\-fllh/ALBoost\-FM
->
-> **💻 代码链接：** https://github.com/Mhrshd-fllh/ALBoost-FM
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2611.24384v1)
 
 ---
 
