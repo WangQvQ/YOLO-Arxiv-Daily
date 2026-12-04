@@ -14,7 +14,21 @@
 
 ## 📑 论文列表
 
-> ### 1. AngleDrone: Benchmarking Full\-Range Viewpoint Robustness in UAV Optical Object Detection
+> ### 1. A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-03 |
+> | 👤 作者 | Walter Iran Amador Valenzuela |
+>
+> **📄 英文摘要：**
+> Autonomous driving remains a challenging problem in mobile robotics due to the need for reliable perception, decision making, and control under limited computational resources. This paper presents a lightweight hybrid vision framework for autonomous driving in the FIRA Urban Challenge using the AGILEX LIMO platform. The proposed system combines classical computer vision techniques for lane and obstacle detection with a YOLOv8n\-based traffic sign recognition module. A hierarchical finite state machine architecture coordinates line following, junction handling, traffic sign interpretation, and obstacle avoidance, while a proportional\-derivative controller generates real\-time steering commands. To evaluate the suitability of learning\-based perception for embedded robotic platforms, a comparative study between AprilTag and YOLO\-based traffic sign recognition was conducted. Experimental results demonstrate that although AprilTags provide superior geometric accuracy, the YOLO\-based approach offers greater robustness under partial occlusion, varying illumination conditions, and non\-ideal viewing angles. Operating entirely on onboard CPU resources using only the RGB stream from an RGB\-D camera, the proposed framework achieved an average processing rate of 14.5 FPS while successfully performing autonomous navigation tasks in FIRA\-style environments. The results demonstrate that combining lightweight deep learning with classical vision methods provides an effective solution for embedded autonomous driving applications.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.06035v1)
+
+---
+
+> ### 2. AngleDrone: Benchmarking Full\-Range Viewpoint Robustness in UAV Optical Object Detection
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,7 +42,7 @@
 
 ---
 
-> ### 2. StealthDrift: Stealthy Physical Mislocation Attack against Vision\-based Autonomous Driving Systems
+> ### 3. StealthDrift: Stealthy Physical Mislocation Attack against Vision\-based Autonomous Driving Systems
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -42,7 +56,7 @@
 
 ---
 
-> ### 3. Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation
+> ### 4. Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -56,7 +70,7 @@
 
 ---
 
-> ### 4. Eye laterality classification from retinal laser Doppler holography images using YOLO
+> ### 5. Eye laterality classification from retinal laser Doppler holography images using YOLO
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -67,20 +81,6 @@
 > Quantitative retinal hemodynamic analysis requires correct anatomical orientation for longitudinal consistency and clinical reporting. Traditionally, laterality \(left vs. right eye\) has been recorded manually by operators, a process prone to human error that can compromise large\-scale data analysis. We present an automated approach for laterality classification using an Ultralytics YOLO11n\-cls convolutional neural network trained on moment\-0 \(M0\) structural images. Our model correctly classified 82 of 84 images \(97.62%\) in a held\-out test set of 42 subjects, supporting automated metadata verification in Doppler holography pipelines. The proposed method enables automatic assignment of eye laterality metadata, reducing reliance on manual entry while providing an independent verification mechanism to detect potential labeling errors.
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2611.37475v1)
-
----
-
-> ### 5. A Paired RGB\-Thermal Benchmark and the MaxSPD\-YOLO Detector for Small Road\-User Detection
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-11-26 |
-> | 👤 作者 | Muhammad Rizwan |
->
-> **📄 英文摘要：**
-> Detecting distant pedestrians, cyclists, and cars remains challenging for lightweight detectors, as these objects often occupy only a few pixels in driving images. This study investigates whether architectural changes that improve small\-object detection can benefit both RGB and thermal modalities. We construct a paired benchmark from FLIR ADAS v1.3, annotating 52,857 objects in RGB images across 9,598 paired frames with shared data splits. Using this benchmark, we evaluate eleven YOLO configurations in both modalities with three training seeds each \(66 runs\). The configuration selected on validation, MaxSPD\-YOLO11n, combines higher\-resolution \(P2\-P4\) detection heads, space\-to\-depth downsampling, and a MaxViT block. Compared with YOLO11n, it improves test AP50:95 from 37.9% to 40.3% in RGB and from 28.2% to 29.9% in thermal. Small\-object AP also increases from 31.5% to 36.0% in RGB and from 21.0% to 22.8% in thermal. The model has 43% fewer parameters but requires more computation and has a higher forward\-pass latency \(13.8 vs. 6.4 GFLOPs; 1.68 vs. 0.92 ms\). Ablation results suggest that the P2\-P4 detection layout accounts for much of the small\-object improvement.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2611.38072v1)
 
 ---
 
