@@ -14,7 +14,63 @@
 
 ## 📑 论文列表
 
-> ### 1. A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge
+> ### 1. From Words to Rows: Prompt\-Conditioned Real\-Time Semantic Mapping for Agricultural Robots
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-07 |
+> | 👤 作者 | Travimadox Webb |
+>
+> **📄 英文摘要：**
+> Plant\-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. Conventional semantic mapping systems typically inherit a fixed detector vocabulary, while many open\-vocabulary perception models remain too computationally expensive for continuous onboard use. This paper presents Semantic Agricultural Navigation Agent map \(SANA\-map\), a real\-time open\-vocabulary semantic mapping system that constructs a multichannel bird's\-eye\-view \(BEV\) map from RGB\-D observations, robot pose, and user\-specified semantic categories. Open\-vocabulary instance masks are fused with depth, back\-projected into a semantic point cloud, voxelised, and collapsed into a metric BEV representation. We evaluate SANA\-map on a controlled 20\-plant indoor test bed and at Greendale Berry Farm in Klapmuts, South Africa. Onboard benchmarking shows that YOLOE reaches 30.3 fps, while proxy prompts recover a usable crop signal when direct crop prompts fail. The complete pipeline operates at 13.7 Hz indoors and 20.9 Hz outdoors; a controlled logging comparison shows that exporting the map every frame reduces throughput to 6.5 Hz, whereas exporting every 30th frame sustains 22.4 Hz. Conditioned on successful row recovery, SANA\-map matches indoor inter\-row spacing with 0.062 m mean absolute error \(12 of 15 runs\) and outdoor within\-bed spacing with 0.134 m mean absolute error \(3 of 5 traverses\) on traversals with coherent pose estimates. Separate drift\-degraded traversals show that odometry error propagates directly into global row distortion. These results demonstrate real\-time, reconfigurable semantic mapping via visually grounded proxy prompting, without farm\- or crop\-specific detector retraining.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.11650v1)
+
+---
+
+> ### 2. Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade\-offs
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-04 |
+> | 👤 作者 | Nouman Javed |
+>
+> **📄 英文摘要：**
+> Accurate mosquito detection supports automated behavioral analysis, but detector rankings depend on the measurement used and available computing resources. We compared 23 approaches for detecting Aedes aegypti in controlled laboratory recordings: four YOLO models, six TorchVision detectors, and 13 classical computer vision methods. Separate recordings provided 7,000 training, 1,500 validation, and 1,500 test images, with 50,000 annotated mosquito instances. Evaluation covered ranked detection without count information, detection at a validation\-selected operating point, and localization with a known count of five mosquitoes per image. Bounding\-box accuracy, centroid localization, and CPU and GPU throughput were compared. YOLOv8n achieved the highest mAP50\-95 \(0.8995\), with AP50 of 0.9899 and GPU throughput of 65.1454 frames per second. Mask R\-CNN was the strongest TorchVision detector \(mAP50\-95 = 0.8778\). Median\-background differencing, Laplacian\-of\-Gaussian detection, and adaptive Gaussian thresholding achieved AP50 values of 0.9884, 0.9866, and 0.9863, respectively, but performed less well at stricter IoU thresholds. Median\-background differencing achieved the highest classical operating\-point F1\-score \(0.9868\), increasing to 0.9903 in the known\-count analysis, and processed 73.0763 frames per second on CPU. Several classical methods achieved mean centroid errors below one pixel for matched detections. Precise bounding\-box geometry accounts for an important part of the advantage of leading deep\-learning models, while classical methods remain useful in controlled imaging when centroid position or CPU throughput is the main requirement. Reporting complementary metrics and separating unknown\-count from known\-count evaluation provides a clearer basis for selecting mosquito detection methods.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.08378v1)
+
+---
+
+> ### 3. Faster Mask\-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-04 |
+> | 👤 作者 | Hao\-Ting Lee |
+>
+> **📄 英文摘要：**
+> Mask\-aware label assignment in Ultralytics YOLO decodes and compares predicted masks, creating large temporaries. We describe a crop\-window method with bit\-identical output to the original on the same hardware and software stack. It preserves the operands, shape and chunking of the logit matrix product. It uses exact counts after thresholding and cropping, restricted to box windows or computed by a dense route when needed. The supported domain requires boolean ground\-truth masks and grids of at most 2^24 pixels. Grid coordinates must be exactly representable in the box data type, and autocasting must be disabled outside CUDA. Other inputs use the original method. Synthetic timings use an RTX 5080 at 640 px and batch 8 with automatic mixed precision. Large calls take 5.6 ms versus 7.8 ms for the current Ultralytics implementation and 12.8 ms for the original. Small calls take 2.0 versus 6.1 and 9.9 ms, respectively. The peak allocation increase for large calls falls from 780 to 553 MiB relative to the current implementation. The equality claim does not extend across machines. GB10 tests find no mismatches in 615 suite runs and 1680 adversarial calls. An earlier chunking scheme failed 33 of 90 cancellation\-prone CUDA tests. Replayed Common Objects in Context \(COCO\) calls from yolo26n\-seg at this setting take 1.88 ms versus 3.42 ms for the current implementation and 5.33 ms for the original. Three\-epoch fine\-tuning matches metrics and checkpoint tensors. A separate upstream implementation on SpaceNet 7 reduces replay time from 7.59 to 3.12 ms, with identical outputs, losses and checkpoints. Every route uses five host synchronizations per call. At 224 px, batch 8 with automatic mixed precision, small calls take 1.175 times as long as the current implementation.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.06804v1)
+
+---
+
+> ### 4. From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-04 |
+> | 👤 作者 | Hector Andres Acosta Pozo |
+>
+> **📄 英文摘要：**
+> Detectors on fixed cameras run every channel of a network trained for all scenes. We learn which channels a deployment can drop and measure what removing them buys, from consumer GPUs to embedded Jetson Orin Nano and TX2 devices, on YOLOv6\-N, S and M. One learned logit per channel, initialized from Taylor importance and trained under a gradual budget on the deployed network, gives a static mask that we fold into the re\-parameterized weights and remove exactly with dependency\-graph pruning. On VOC the pruned YOLOv6\-N keeps 62.1 mAP@0.5:0.95 at 12% fewer MACs against 63.5 unpruned, where magnitude pruning to the same MACs reaches 42 and masks from a per\-image gating network 57. With silenced alignment and percentile calibration, quantization\-aware INT8 engines lose 0.8 to 1.4 points against floating point. What the removed channels buy depends on the device. On consumer GPUs a nano detector is launch\-bound at batch 1 and pruning buys no latency. On a Jetson Orin Nano the pruned models are only 1.5\-7% faster in FP16, and in INT8 the nano model must be aligned to 32 channels to tie the unpruned one. On the older, compute\-bound Jetson TX2 the pruned models are up to 13% faster in FP16 and use up to 15% less energy per image. Pruning gives operating points between the released YOLOv6 widths without new pretraining, though below the interpolated line. Dynamic gating, where the work started, is a negative result: the gating network costs 2.6 times YOLOv6\-N and its masks lose 7\-14 points. On the fixed\-camera dataset ROAD\-SEC one static mask removes 24% of the MACs for 1.2 mAP; per\-camera masks remove no more. Code, logs and scripts are released.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.06692v1)
+
+---
+
+> ### 5. A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -25,62 +81,6 @@
 > Autonomous driving remains a challenging problem in mobile robotics due to the need for reliable perception, decision making, and control under limited computational resources. This paper presents a lightweight hybrid vision framework for autonomous driving in the FIRA Urban Challenge using the AGILEX LIMO platform. The proposed system combines classical computer vision techniques for lane and obstacle detection with a YOLOv8n\-based traffic sign recognition module. A hierarchical finite state machine architecture coordinates line following, junction handling, traffic sign interpretation, and obstacle avoidance, while a proportional\-derivative controller generates real\-time steering commands. To evaluate the suitability of learning\-based perception for embedded robotic platforms, a comparative study between AprilTag and YOLO\-based traffic sign recognition was conducted. Experimental results demonstrate that although AprilTags provide superior geometric accuracy, the YOLO\-based approach offers greater robustness under partial occlusion, varying illumination conditions, and non\-ideal viewing angles. Operating entirely on onboard CPU resources using only the RGB stream from an RGB\-D camera, the proposed framework achieved an average processing rate of 14.5 FPS while successfully performing autonomous navigation tasks in FIRA\-style environments. The results demonstrate that combining lightweight deep learning with classical vision methods provides an effective solution for embedded autonomous driving applications.
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2612.06035v1)
-
----
-
-> ### 2. AngleDrone: Benchmarking Full\-Range Viewpoint Robustness in UAV Optical Object Detection
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-01 |
-> | 👤 作者 | Xianping Ma |
->
-> **📄 英文摘要：**
-> Object detection benchmarks for unmanned aerial vehicles \(UAVs\) cover limited viewing angles, making it difficult to assess how detectors perform across viewpoints. We present AngleDrone, a benchmark for optical detection of traffic objects across pitch angles from $0^circ$ to $90^circ$. AngleDrone integrates seven subsets from six public datasets and harmonizes their annotations into eight object categories. It contains 99,271 images and 2,198,848 annotated instances across four viewpoint domains: grazing, low\-oblique, high\-oblique, and near\-nadir. We evaluate thirteen real\-time detectors, including YOLO and RT\-DETR models. Detection performance varies substantially across viewpoint domains, with accuracy increasing toward nadir for cars and decreasing for pedestrians and cyclists. To examine how geometry relates to these patterns, we compute the normalized projected silhouette area \(NPSA\) of representative 3D models for the three categories. NPSA measures the orthographic silhouette area at a given view relative to the largest silhouette area of the same model over the sampled views. The resulting profiles follow the overall direction of the corresponding detection trends. AngleDrone provides a protocol for evaluating detector performance across the full pitch\-angle range and examining how viewpoint sensitivity varies by category.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.01321v1)
-
----
-
-> ### 3. StealthDrift: Stealthy Physical Mislocation Attack against Vision\-based Autonomous Driving Systems
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-11-30 |
-> | 👤 作者 | Jiarui Li |
->
-> **📄 英文摘要：**
-> Spatiotemporal consistency defenses aim to detect physical adversarial attacks on vision\-based autonomous driving systems using reconstructed object components, triangulated scene geometry, or ego\-vehicle kinematics. These defenses report high detection rates, but each calibrates its alarm threshold on benign driving data, implicitly assuming that an attack will cause an abrupt change in the perceived scene.   We present StealthDrift, an attack that uses dynamic adversarial patches to gradually shift an object's detected location. Its optimization limits both the magnitude and rate of the target shift and accounts for the defenses' alarm criteria. We evaluate StealthDrift against four defenses across YOLO\-based and bird's\-eye\-view perception systems. Average attack success rates are 73.2% on nuScenes, 89.8% in closed\-loop CARLA\-Apollo simulation, and 70% in physical driving experiments involving two vehicles. The closed\-loop trials show that object mislocalization can lead to unsafe control actions.   Our analysis shows that detection continuity and bounding\-box stability are important for sustained evasion. However, controlled directional drift transfers less readily across the tested models than object hiding does. Guided by these observations, we develop a prototype defense that uses model diversification to disrupt cross\-model transfer and monitors the resulting temporal inconsistencies to detect and mitigate the attack. The prototype detects 100% of attacks at a 3% false\-positive rate in the evaluated setting. These results extend the study of adversarial attacks on object detection to stealthy drift and identify a way to mitigate it.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.00358v1)
-
----
-
-> ### 4. Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-11-28 |
-> | 👤 作者 | Ikjoo Oh |
->
-> **📄 英文摘要：**
-> Solar filament masks from different instruments encode useful shape information, but image contrast and annotation conventions vary. We study two ways to construct training images for full\-disk GONG H\-alpha instance segmentation. The first transfers annotated GONG filament cutouts and their masks onto a GONG background. The second transfers filament outlines from CHASE and renders their contrast using attenuation profiles measured from GONG training observations. In early YOLO experiments, internal validation panoptic quality \(PQ\) was 0.39 with real GONG images alone and 0.43 with GONG copy\-paste. We evaluated subsequent configurations on 91 GONG development frames with 101 annotator\-image groups and 708 reference instances. At identical decoding settings, a ConvNeXt\-Tiny U\-Net trained with CHASE\-shape composites obtained 0.431117 PQ compared with 0.429419 for GONG copy\-paste. It produced 6.65% fewer false positives and 3.04% more false negatives, with nearly unchanged mean IoU among matched masks. Selecting a separate decoding threshold gave 0.431339 PQ. In a separate experiment, continuing both branches of a GONG ensemble on CHASE observations alone reduced GONG PQ from 0.471930 to 0.106709 under the original fusion rules. The full YOLO \+ U\-Net pipeline trained with real GONG images and both synthetic sources achieved 0.4819 PQ compared with 0.4719 for the original ensemble on the same 91 frames. Differences in sampling, optimization history, decoding, and execution environment limit attribution of the observed gains to synthesis alone.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2611.38633v1)
-
----
-
-> ### 5. Eye laterality classification from retinal laser Doppler holography images using YOLO
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-11-27 |
-> | 👤 作者 | Matthis Guillet |
->
-> **📄 英文摘要：**
-> Quantitative retinal hemodynamic analysis requires correct anatomical orientation for longitudinal consistency and clinical reporting. Traditionally, laterality \(left vs. right eye\) has been recorded manually by operators, a process prone to human error that can compromise large\-scale data analysis. We present an automated approach for laterality classification using an Ultralytics YOLO11n\-cls convolutional neural network trained on moment\-0 \(M0\) structural images. Our model correctly classified 82 of 84 images \(97.62%\) in a held\-out test set of 42 subjects, supporting automated metadata verification in Doppler holography pipelines. The proposed method enables automatic assignment of eye laterality metadata, reducing reliance on manual entry while providing an independent verification mechanism to detect potential labeling errors.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2611.37475v1)
 
 ---
 
