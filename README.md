@@ -14,7 +14,21 @@
 
 ## 📑 论文列表
 
-> ### 1. From Words to Rows: Prompt\-Conditioned Real\-Time Semantic Mapping for Agricultural Robots
+> ### 1. A robust and efficient vehicle velocity estimation pipeline based on short\-term memory with object simplification
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-08 |
+> | 👤 作者 | Jiuxuan Tang |
+>
+> **📄 英文摘要：**
+> Neuromorphic computing offers an energy\-efficient route for processing temporal information, and has been applied widely, especially in situations where encoding and decoding temporal information are needed. However, its potential in motion perception is yet to be fully discovered and conventional methods such as optical flow usually require huge computing power and fail under changing illumination, making implementation on edge devices difficult. To solve this bottleneck, we have designed a perception pipeline that includes a YOLO detector, a short\-term memory layer and a Hybrid\-m neural network, whose stages can be trained separately on different datasets. The mechanism and capacity of short\-term memory on motion encoding are tested on a series of Moving\-MNIST\-based datasets, revealing the advantages of short\-term memory in processing temporal and spatial information: the encoder classifies motion direction with 99.75% accuracy, and removing the short\-term memory collapses it \(11x\). Further, we confirm that this pipeline produces robust results in regressing the radial and tangential velocity of vehicles under illumination shifts and sensor noise in driving scenes: radial MAE degrades by 70\-119% where optical flow degrades by over 400%, and the tangential estimate stays immune; system\-wide, the pipeline reduces energy by 75% and parameters by 47% relative to the optical\-flow baseline.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.13143v1)
+
+---
+
+> ### 2. From Words to Rows: Prompt\-Conditioned Real\-Time Semantic Mapping for Agricultural Robots
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,7 +42,7 @@
 
 ---
 
-> ### 2. Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade\-offs
+> ### 3. Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade\-offs
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -42,7 +56,7 @@
 
 ---
 
-> ### 3. Faster Mask\-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit
+> ### 4. Faster Mask\-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -56,7 +70,7 @@
 
 ---
 
-> ### 4. From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge
+> ### 5. From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -67,20 +81,6 @@
 > Detectors on fixed cameras run every channel of a network trained for all scenes. We learn which channels a deployment can drop and measure what removing them buys, from consumer GPUs to embedded Jetson Orin Nano and TX2 devices, on YOLOv6\-N, S and M. One learned logit per channel, initialized from Taylor importance and trained under a gradual budget on the deployed network, gives a static mask that we fold into the re\-parameterized weights and remove exactly with dependency\-graph pruning. On VOC the pruned YOLOv6\-N keeps 62.1 mAP@0.5:0.95 at 12% fewer MACs against 63.5 unpruned, where magnitude pruning to the same MACs reaches 42 and masks from a per\-image gating network 57. With silenced alignment and percentile calibration, quantization\-aware INT8 engines lose 0.8 to 1.4 points against floating point. What the removed channels buy depends on the device. On consumer GPUs a nano detector is launch\-bound at batch 1 and pruning buys no latency. On a Jetson Orin Nano the pruned models are only 1.5\-7% faster in FP16, and in INT8 the nano model must be aligned to 32 channels to tie the unpruned one. On the older, compute\-bound Jetson TX2 the pruned models are up to 13% faster in FP16 and use up to 15% less energy per image. Pruning gives operating points between the released YOLOv6 widths without new pretraining, though below the interpolated line. Dynamic gating, where the work started, is a negative result: the gating network costs 2.6 times YOLOv6\-N and its masks lose 7\-14 points. On the fixed\-camera dataset ROAD\-SEC one static mask removes 24% of the MACs for 1.2 mAP; per\-camera masks remove no more. Code, logs and scripts are released.
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2612.06692v1)
-
----
-
-> ### 5. A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-03 |
-> | 👤 作者 | Walter Iran Amador Valenzuela |
->
-> **📄 英文摘要：**
-> Autonomous driving remains a challenging problem in mobile robotics due to the need for reliable perception, decision making, and control under limited computational resources. This paper presents a lightweight hybrid vision framework for autonomous driving in the FIRA Urban Challenge using the AGILEX LIMO platform. The proposed system combines classical computer vision techniques for lane and obstacle detection with a YOLOv8n\-based traffic sign recognition module. A hierarchical finite state machine architecture coordinates line following, junction handling, traffic sign interpretation, and obstacle avoidance, while a proportional\-derivative controller generates real\-time steering commands. To evaluate the suitability of learning\-based perception for embedded robotic platforms, a comparative study between AprilTag and YOLO\-based traffic sign recognition was conducted. Experimental results demonstrate that although AprilTags provide superior geometric accuracy, the YOLO\-based approach offers greater robustness under partial occlusion, varying illumination conditions, and non\-ideal viewing angles. Operating entirely on onboard CPU resources using only the RGB stream from an RGB\-D camera, the proposed framework achieved an average processing rate of 14.5 FPS while successfully performing autonomous navigation tasks in FIRA\-style environments. The results demonstrate that combining lightweight deep learning with classical vision methods provides an effective solution for embedded autonomous driving applications.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.06035v1)
 
 ---
 
