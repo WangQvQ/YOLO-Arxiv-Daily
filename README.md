@@ -14,7 +14,37 @@
 
 ## 📑 论文列表
 
-> ### 1. A robust and efficient vehicle velocity estimation pipeline based on short\-term memory with object simplification
+> ### 1. UniTabBank: A Large Scale Multi\-Lingual, Multi\-Layout, Multi\-Type, Multi\-Format Dataset for Table Detection
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-09 |
+> | 👤 作者 | Ajoy Mondal |
+>
+> **📄 英文摘要：**
+> Tables play a key role in conveying structured data across documents. Accurate table detection is crucial for downstream tasks such as structure recognition and information extraction. However, current datasets lack diversity in format, language, and layout, limiting their generalization to real\-world scenarios. This underscores the need for well\-annotated datasets that are multilingual, layout diverse, document agnostic, and format rich.   To address these limitations, we introduce UniTabBank, a large\-scale and diverse table detection dataset designed to reflect realistic use cases. UniTabBank is characterized by five key attributes: \(i\) Multi\-Lingual: supporting 28 languages, including Arabic, English, and Hindi; \(ii\) Multi\-Layout: encompassing both single\-column and multi\-column documents; \(iii\) Multi\-Type: covering a wide range of document genres, such as annual reports, books, newspapers, and magazines; \(iv\) Multi\-Format: comprising scanned documents, photographed pages, and PDFs; and \(v\) Scale and Annotation Quality: consisting of 55,443 document page images with 82,114 accurately annotated table instances, providing both scale and annotation precision.   Additionally, we introduce UniTabDet, a YOLO\-based model for table detection, which outperforms state\-of\-the\-art methods on eight out of nine table detection benchmarks. Cross\-benchmark evaluation highlights the strong generalization capability of UniTabBank compared to existing benchmarks. The dataset and models are publicly available.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.14386v1)
+
+---
+
+> ### 2. Ultralytics Tracker: Online Multi\-Object Tracking with Detector\-Native Appearance and Motion Uncertainty
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-08 |
+> | 👤 作者 | Glenn Jocher |
+>
+> **📄 英文摘要：**
+> Ultralytics develops YOLO, its inference runtime, and Ultralytics Tracker as one system. The tracker samples four points per box from detector features, so re\-identification needs no separate encoder or training. It estimates diagonal appearance covariance online, grows it during gaps, and compares returns with track and scene distributions. Finer per\-point descriptors rank known candidates. A damped motion filter propagates box uncertainty. We compare seven presets on five datasets with YOLO26n and YOLO26x and all five sizes on MOT17. Ultralytics Tracker leads IDF1 and HOTA in all six development groups with YOLO26x and in four with YOLO26n. Its YOLO26x MOT17 lead depends on extra low\-confidence candidates. On MOT20, it has the lowest median latency at every size. Code is at https://github.com/ultralytics/ultralytics
+>
+> **💻 代码链接：** https://github.com/ultralytics/ultralytics
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.14102v1)
+
+---
+
+> ### 3. A robust and efficient vehicle velocity estimation pipeline based on short\-term memory with object simplification
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,7 +58,7 @@
 
 ---
 
-> ### 2. From Words to Rows: Prompt\-Conditioned Real\-Time Semantic Mapping for Agricultural Robots
+> ### 4. From Words to Rows: Prompt\-Conditioned Real\-Time Semantic Mapping for Agricultural Robots
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -42,7 +72,7 @@
 
 ---
 
-> ### 3. Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade\-offs
+> ### 5. Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade\-offs
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -53,34 +83,6 @@
 > Accurate mosquito detection supports automated behavioral analysis, but detector rankings depend on the measurement used and available computing resources. We compared 23 approaches for detecting Aedes aegypti in controlled laboratory recordings: four YOLO models, six TorchVision detectors, and 13 classical computer vision methods. Separate recordings provided 7,000 training, 1,500 validation, and 1,500 test images, with 50,000 annotated mosquito instances. Evaluation covered ranked detection without count information, detection at a validation\-selected operating point, and localization with a known count of five mosquitoes per image. Bounding\-box accuracy, centroid localization, and CPU and GPU throughput were compared. YOLOv8n achieved the highest mAP50\-95 \(0.8995\), with AP50 of 0.9899 and GPU throughput of 65.1454 frames per second. Mask R\-CNN was the strongest TorchVision detector \(mAP50\-95 = 0.8778\). Median\-background differencing, Laplacian\-of\-Gaussian detection, and adaptive Gaussian thresholding achieved AP50 values of 0.9884, 0.9866, and 0.9863, respectively, but performed less well at stricter IoU thresholds. Median\-background differencing achieved the highest classical operating\-point F1\-score \(0.9868\), increasing to 0.9903 in the known\-count analysis, and processed 73.0763 frames per second on CPU. Several classical methods achieved mean centroid errors below one pixel for matched detections. Precise bounding\-box geometry accounts for an important part of the advantage of leading deep\-learning models, while classical methods remain useful in controlled imaging when centroid position or CPU throughput is the main requirement. Reporting complementary metrics and separating unknown\-count from known\-count evaluation provides a clearer basis for selecting mosquito detection methods.
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2612.08378v1)
-
----
-
-> ### 4. Faster Mask\-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-04 |
-> | 👤 作者 | Hao\-Ting Lee |
->
-> **📄 英文摘要：**
-> Mask\-aware label assignment in Ultralytics YOLO decodes and compares predicted masks, creating large temporaries. We describe a crop\-window method with bit\-identical output to the original on the same hardware and software stack. It preserves the operands, shape and chunking of the logit matrix product. It uses exact counts after thresholding and cropping, restricted to box windows or computed by a dense route when needed. The supported domain requires boolean ground\-truth masks and grids of at most 2^24 pixels. Grid coordinates must be exactly representable in the box data type, and autocasting must be disabled outside CUDA. Other inputs use the original method. Synthetic timings use an RTX 5080 at 640 px and batch 8 with automatic mixed precision. Large calls take 5.6 ms versus 7.8 ms for the current Ultralytics implementation and 12.8 ms for the original. Small calls take 2.0 versus 6.1 and 9.9 ms, respectively. The peak allocation increase for large calls falls from 780 to 553 MiB relative to the current implementation. The equality claim does not extend across machines. GB10 tests find no mismatches in 615 suite runs and 1680 adversarial calls. An earlier chunking scheme failed 33 of 90 cancellation\-prone CUDA tests. Replayed Common Objects in Context \(COCO\) calls from yolo26n\-seg at this setting take 1.88 ms versus 3.42 ms for the current implementation and 5.33 ms for the original. Three\-epoch fine\-tuning matches metrics and checkpoint tensors. A separate upstream implementation on SpaceNet 7 reduces replay time from 7.59 to 3.12 ms, with identical outputs, losses and checkpoints. Every route uses five host synchronizations per call. At 224 px, batch 8 with automatic mixed precision, small calls take 1.175 times as long as the current implementation.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.06804v1)
-
----
-
-> ### 5. From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-04 |
-> | 👤 作者 | Hector Andres Acosta Pozo |
->
-> **📄 英文摘要：**
-> Detectors on fixed cameras run every channel of a network trained for all scenes. We learn which channels a deployment can drop and measure what removing them buys, from consumer GPUs to embedded Jetson Orin Nano and TX2 devices, on YOLOv6\-N, S and M. One learned logit per channel, initialized from Taylor importance and trained under a gradual budget on the deployed network, gives a static mask that we fold into the re\-parameterized weights and remove exactly with dependency\-graph pruning. On VOC the pruned YOLOv6\-N keeps 62.1 mAP@0.5:0.95 at 12% fewer MACs against 63.5 unpruned, where magnitude pruning to the same MACs reaches 42 and masks from a per\-image gating network 57. With silenced alignment and percentile calibration, quantization\-aware INT8 engines lose 0.8 to 1.4 points against floating point. What the removed channels buy depends on the device. On consumer GPUs a nano detector is launch\-bound at batch 1 and pruning buys no latency. On a Jetson Orin Nano the pruned models are only 1.5\-7% faster in FP16, and in INT8 the nano model must be aligned to 32 channels to tie the unpruned one. On the older, compute\-bound Jetson TX2 the pruned models are up to 13% faster in FP16 and use up to 15% less energy per image. Pruning gives operating points between the released YOLOv6 widths without new pretraining, though below the interpolated line. Dynamic gating, where the work started, is a negative result: the gating network costs 2.6 times YOLOv6\-N and its masks lose 7\-14 points. On the fixed\-camera dataset ROAD\-SEC one static mask removes 24% of the MACs for 1.2 mAP; per\-camera masks remove no more. Code, logs and scripts are released.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.06692v1)
 
 ---
 
