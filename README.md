@@ -14,7 +14,49 @@
 
 ## 📑 论文列表
 
-> ### 1. UniTabBank: A Large Scale Multi\-Lingual, Multi\-Layout, Multi\-Type, Multi\-Format Dataset for Table Detection
+> ### 1. From single junctions to networks: margination of rigid particles in blood flow in a low\-cost biomimetic microvascular network\-on\-a\-chip
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-11 |
+> | 👤 作者 | Mehdi Abbasi |
+>
+> **📄 英文摘要：**
+> Margination\-\-\-the lateral migration of particles toward vessel walls\-\-\-governs the transport of circulating cells and drug carriers in the microcirculation, yet most microfluidic studies remain limited to single straight channels with rectangular cross section that lack the geometry and the connected topology of real vascular networks. Here, we present a low\-cost biomimetic microfluidic platform with rounded cross\-sections that combines a diverging arteriolar network and a converging venular network with physiological junction spacing. We integrated tunable multispectral illumination with a YOLO\-based deep learning model for automated particle tracking, enabling us to quantify rigid particle margination in red blood cell suspensions across reservoir hematocrits from 5 per cent to 40 per cent. We find that margination develops non\-uniformly across the network: the margination index increases monotonically along successive arteriolar bifurcations but drops at each venular confluence, where streamline mixing resets the cell\-free layer. Velocity analysis reveals that near\-wall and centreline particle speeds respond differently to hematocrit depending on local branch geometry, with the velocity ratio Vc/Vw decreasing from 4 to 1.5 as hematocrit rises. Optimal margination occurs at an intermediate hematocrit of approximately 20 per cent, reflecting a competition between steric expulsion from the red blood cell core and viscous damping at high cell concentrations. These results demonstrate that network topology modulates margination in ways that single\-channel models cannot capture, with implications for the design of particulate drug carriers and the interpretation of cell transport in vivo.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.18283v1)
+
+---
+
+> ### 2. SCOUT: A Robot\-Aware Deployment Framework for Open\-Vocabulary Detection on Resource\-Constrained Mobile Robots
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-11 |
+> | 👤 作者 | Abdul Basit |
+>
+> **📄 英文摘要：**
+> Open\-vocabulary detectors \(OVDs\) promise language\-specified object search on mobile robots, but benchmark accuracy alone does not determine whether a model can close the perception\-navigation loop on embedded hardware. We present SCOUT, a robot\-aware deployment framework and evaluation protocol that couples three gates into a deploy/reject decision: open\-vocabulary benchmark performance, embedded runtime/resource feasibility, and closed\-loop robot behavior. The embedded gate measures the physical consequences of perception through detector rate, latency tails, resource use, and perception gap, the distance traveled between semantic updates. SCOUT is instantiated on an AgileX LIMO object\-search stack combining RGB\-D perception, target localization, exploration, and recovery behaviors. Across benchmarks, Unity indoor simulation, Jetson Orin Nano profiling, and 40 real\-robot trials on the AgileX Simulation Table over four object classes, we find that transformer compression that preserves benchmark performance does not imply deployability: OWLv2/OWL\-style FP32 and 10\-layer FP16 variants run at 0.32\-0.39 Hz on the robot, producing 0.52\-0.63 m perception gaps at 0.2 m/s. By contrast, YOLO\-World\-S FP16 reaches 6.67 Hz with 136.9 ms p95 latency and a 3.0 cm perception gap, making it the only evaluated configuration that satisfies the robot\-derived physical deployment gate \(5 Hz/200 ms\). The real\-robot trials separate semantic deployability from navigation robustness: for the configuration that passes SCOUT's gate, residual failures are dominated by collision, immobilization, and timeout events rather than semantic false\-goal selection. These results show that OVD deployment for mobile robots is a robot\-level co\-design problem: model selection must account for perception gap, latency tails, resource envelopes, and downstream navigation failures rather than benchmark accuracy alone.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.18078v1)
+
+---
+
+> ### 3. FAU CAAI at FathomNetCLEF 2026: Multi\-Architecture Ensembling with Distribution\-Aware Test\-Time Augmentation
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-11 |
+> | 👤 作者 | Dan Zimmerman |
+>
+> **📄 英文摘要：**
+> We describe our entry to the FathomNetCLEF 2026 challenge: object detection in deep\-sea imagery under positive\-unlabeled \(PU\) supervision with a substantial train/test distribution shift. In a 5\-week sprint we identify three positive levers: \(i\) supplementing the 6,463\-image train set with external FathomNet mining \(\+0.153 mAP@\[.5:.95\] over baseline\), \(ii\) adding MBARI VARS\-pretrained YOLO models from FathomNet's HuggingFace hub as zero\-shot ensemble members \(\+0.032 aggregate\), and \(iii\) multi\-scale test\-time augmentation \(TTA\) at the test set's native bimodal resolutions \(\+0.004\). The third lever follows from parsing coco\_url fields: training images come only from Schmidt Ocean Institute and NOAA cruises, while test images are exclusively MBARI VARS framegrabs at 720x486 and 1920x1080. Soft\-NMS ensembling \($σ$=0.7\) over 21 prediction streams scores 0.3035 mAP on the public leaderboard and 0.2964 on the private one, ranking 2nd of 102 teams on both, so our public\-guided choices did not overfit. For transparency, we also report a post\-deadline variant without one member trained on Claude\-API\-relabeled test images; it scores 0.3031 \(\-0.0004\). The rules permit relabeling provided data, but the test/training boundary is ambiguous, so we document both. We also find that a member's standalone proxy F1 is rank\-anti\-correlated with its ensemble contribution \(Spearman $ρ$=\-0.74, p=0.0017\): the highest\-F1 model supplies 0.6% of fused detections and the three lowest\-F1 RT\-DETR variants 65.8%, so pruning by standalone metrics misleads; we frame this as a hypothesis given proxy instability. Finally, we catalog negative results, including fine\-tuning MBARI checkpoints on external plus self\-labeled test data \(\-0.025\) and TTA at non\-native scales \(\-0.0035 to \-0.0038\).
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.17893v1)
+
+---
+
+> ### 4. UniTabBank: A Large Scale Multi\-Lingual, Multi\-Layout, Multi\-Type, Multi\-Format Dataset for Table Detection
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,7 +70,7 @@
 
 ---
 
-> ### 2. Ultralytics Tracker: Online Multi\-Object Tracking with Detector\-Native Appearance and Motion Uncertainty
+> ### 5. Ultralytics Tracker: Online Multi\-Object Tracking with Detector\-Native Appearance and Motion Uncertainty
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -41,48 +83,6 @@
 > **💻 代码链接：** https://github.com/ultralytics/ultralytics
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2612.14102v1)
-
----
-
-> ### 3. A robust and efficient vehicle velocity estimation pipeline based on short\-term memory with object simplification
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-08 |
-> | 👤 作者 | Jiuxuan Tang |
->
-> **📄 英文摘要：**
-> Neuromorphic computing offers an energy\-efficient route for processing temporal information, and has been applied widely, especially in situations where encoding and decoding temporal information are needed. However, its potential in motion perception is yet to be fully discovered and conventional methods such as optical flow usually require huge computing power and fail under changing illumination, making implementation on edge devices difficult. To solve this bottleneck, we have designed a perception pipeline that includes a YOLO detector, a short\-term memory layer and a Hybrid\-m neural network, whose stages can be trained separately on different datasets. The mechanism and capacity of short\-term memory on motion encoding are tested on a series of Moving\-MNIST\-based datasets, revealing the advantages of short\-term memory in processing temporal and spatial information: the encoder classifies motion direction with 99.75% accuracy, and removing the short\-term memory collapses it \(11x\). Further, we confirm that this pipeline produces robust results in regressing the radial and tangential velocity of vehicles under illumination shifts and sensor noise in driving scenes: radial MAE degrades by 70\-119% where optical flow degrades by over 400%, and the tangential estimate stays immune; system\-wide, the pipeline reduces energy by 75% and parameters by 47% relative to the optical\-flow baseline.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.13143v1)
-
----
-
-> ### 4. From Words to Rows: Prompt\-Conditioned Real\-Time Semantic Mapping for Agricultural Robots
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-07 |
-> | 👤 作者 | Travimadox Webb |
->
-> **📄 英文摘要：**
-> Plant\-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. Conventional semantic mapping systems typically inherit a fixed detector vocabulary, while many open\-vocabulary perception models remain too computationally expensive for continuous onboard use. This paper presents Semantic Agricultural Navigation Agent map \(SANA\-map\), a real\-time open\-vocabulary semantic mapping system that constructs a multichannel bird's\-eye\-view \(BEV\) map from RGB\-D observations, robot pose, and user\-specified semantic categories. Open\-vocabulary instance masks are fused with depth, back\-projected into a semantic point cloud, voxelised, and collapsed into a metric BEV representation. We evaluate SANA\-map on a controlled 20\-plant indoor test bed and at Greendale Berry Farm in Klapmuts, South Africa. Onboard benchmarking shows that YOLOE reaches 30.3 fps, while proxy prompts recover a usable crop signal when direct crop prompts fail. The complete pipeline operates at 13.7 Hz indoors and 20.9 Hz outdoors; a controlled logging comparison shows that exporting the map every frame reduces throughput to 6.5 Hz, whereas exporting every 30th frame sustains 22.4 Hz. Conditioned on successful row recovery, SANA\-map matches indoor inter\-row spacing with 0.062 m mean absolute error \(12 of 15 runs\) and outdoor within\-bed spacing with 0.134 m mean absolute error \(3 of 5 traverses\) on traversals with coherent pose estimates. Separate drift\-degraded traversals show that odometry error propagates directly into global row distortion. These results demonstrate real\-time, reconfigurable semantic mapping via visually grounded proxy prompting, without farm\- or crop\-specific detector retraining.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.11650v1)
-
----
-
-> ### 5. Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade\-offs
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-04 |
-> | 👤 作者 | Nouman Javed |
->
-> **📄 英文摘要：**
-> Accurate mosquito detection supports automated behavioral analysis, but detector rankings depend on the measurement used and available computing resources. We compared 23 approaches for detecting Aedes aegypti in controlled laboratory recordings: four YOLO models, six TorchVision detectors, and 13 classical computer vision methods. Separate recordings provided 7,000 training, 1,500 validation, and 1,500 test images, with 50,000 annotated mosquito instances. Evaluation covered ranked detection without count information, detection at a validation\-selected operating point, and localization with a known count of five mosquitoes per image. Bounding\-box accuracy, centroid localization, and CPU and GPU throughput were compared. YOLOv8n achieved the highest mAP50\-95 \(0.8995\), with AP50 of 0.9899 and GPU throughput of 65.1454 frames per second. Mask R\-CNN was the strongest TorchVision detector \(mAP50\-95 = 0.8778\). Median\-background differencing, Laplacian\-of\-Gaussian detection, and adaptive Gaussian thresholding achieved AP50 values of 0.9884, 0.9866, and 0.9863, respectively, but performed less well at stricter IoU thresholds. Median\-background differencing achieved the highest classical operating\-point F1\-score \(0.9868\), increasing to 0.9903 in the known\-count analysis, and processed 73.0763 frames per second on CPU. Several classical methods achieved mean centroid errors below one pixel for matched detections. Precise bounding\-box geometry accounts for an important part of the advantage of leading deep\-learning models, while classical methods remain useful in controlled imaging when centroid position or CPU throughput is the main requirement. Reporting complementary metrics and separating unknown\-count from known\-count evaluation provides a clearer basis for selecting mosquito detection methods.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.08378v1)
 
 ---
 
