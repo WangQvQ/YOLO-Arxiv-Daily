@@ -14,7 +14,35 @@
 
 ## 📑 论文列表
 
-> ### 1. YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO
+> ### 1. From State Frames to Event Intervals: Anchor\-Free 1D and 2D Heart Sound Localization with Partial\-Span Auditing, Edge Trade\-Offs, and Exploratory Systolic Murmur Probing
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-15 |
+> | 👤 作者 | Aolin Zhou |
+>
+> **📄 英文摘要：**
+> Portable stethoscopes in community screening record standalone phonocardiogram \(PCG\) audio without synchronized electrocardiograms. Automated analysis therefore requires direct localization of first and second heart sounds \(S1 and S2\) to separate weak systolic murmurs from valve closures. Frame\-wise segmentation scores discrete time bins independently and loses boundary precision at strict intersection\-over\-union \(IoU >= 0.75\). In addition, partial\-span annotations in clinical archives distort full\-recording evaluation. Here we formulate heart sound localization as single\-stage, anchor\-free continuous interval regression across phase\-aligned log\-Mel spectrograms \(2D\-MelRes\-YOLO\) and raw waveforms \(YOLO\-1D\), paired with an exploratory systolic multiple instance learning probe \(MurmurMIL\). On subject\-disjoint CirCor strict\-union windows, 2D\-MelRes\-YOLO and YOLO\-1D\-Res achieve mAP@0.75 scores of 0.6449 and 0.6322. Both models outperform weighted, unweighted, and boundary\-calibrated 2D segmentation \(p < 0.001\) primarily by regressing geometric interval midpoints instead of skewed envelope peaks. Simulated partial\-span masking on PhysioNet/CinC 2016 confirms that 93.7%\-95.8% of detections in unannotated intervals reflect genuine hidden heartbeats. In zero\-shot cross\-center testing, 2D\-MelRes\-YOLO transfers more reliably across unfamiliar stethoscopes \(mAP@0.75 = 0.6303\). By contrast, native 1D detection reduces multiply\-accumulate operations by 7.91x, speeds single\-core Jetson Orin ARM inference by 5.80x, cuts intrinsic tensor memory by 4.24x, and supports systolic murmur probing at 0.8788 AUC.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.24056v1)
+
+---
+
+> ### 2. Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-15 |
+> | 👤 作者 | Gopinath Behera |
+>
+> **📄 英文摘要：**
+> Signature verification on cheques is still central to how banks confirm a transaction is legitimate. Despite the rise of digital payments, cheques remain common, especially among corporate and institutional users. Manual verification is slow, depends on the reviewer's judgment, and doesn't hold up when banks process large volumes daily. An automated system that produces consistent, explainable decisions would help. This paper presents a two\-stage framework for cheque signature verification: detection, then verification. The detection stage uses a YOLO\-based object detector trained to locate cheque components \(signature, date, payee, legal amount, courtesy amount\). One risk with this setup is positional bias: the model learns where a field usually appears instead of what it looks like. To prevent that, we trained on ten cheque layouts with fields in different positions, forcing the model to learn each component's visual and semantic features rather than its typical location. Once a signature is detected, we crop it, convert it to RGB, resize it while preserving aspect ratio, and normalise it using ImageNet statistics. A fine\-tuned ResNet50 then classifies it as genuine or forged in a writer\-dependent setup. We also apply XAI methods so decisions come with a visual explanation instead of a black\-box output.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.23970v1)
+
+---
+
+> ### 3. YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,7 +56,7 @@
 
 ---
 
-> ### 2. Milliseconds Matter: Pushing YOLO to the Limit for Real\-time Object Detection
+> ### 4. Milliseconds Matter: Pushing YOLO to the Limit for Real\-time Object Detection
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -42,7 +70,7 @@
 
 ---
 
-> ### 3. Enhancing RT\-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition
+> ### 5. Enhancing RT\-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -55,34 +83,6 @@
 > **💻 代码链接：** https://github.com/quoccuonglqd/RT-DETR
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2612.20065v1)
-
----
-
-> ### 4. From single junctions to networks: margination of rigid particles in blood flow in a low\-cost biomimetic microvascular network\-on\-a\-chip
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-11 |
-> | 👤 作者 | Mehdi Abbasi |
->
-> **📄 英文摘要：**
-> Margination\-\-\-the lateral migration of particles toward vessel walls\-\-\-governs the transport of circulating cells and drug carriers in the microcirculation, yet most microfluidic studies remain limited to single straight channels with rectangular cross section that lack the geometry and the connected topology of real vascular networks. Here, we present a low\-cost biomimetic microfluidic platform with rounded cross\-sections that combines a diverging arteriolar network and a converging venular network with physiological junction spacing. We integrated tunable multispectral illumination with a YOLO\-based deep learning model for automated particle tracking, enabling us to quantify rigid particle margination in red blood cell suspensions across reservoir hematocrits from 5 per cent to 40 per cent. We find that margination develops non\-uniformly across the network: the margination index increases monotonically along successive arteriolar bifurcations but drops at each venular confluence, where streamline mixing resets the cell\-free layer. Velocity analysis reveals that near\-wall and centreline particle speeds respond differently to hematocrit depending on local branch geometry, with the velocity ratio Vc/Vw decreasing from 4 to 1.5 as hematocrit rises. Optimal margination occurs at an intermediate hematocrit of approximately 20 per cent, reflecting a competition between steric expulsion from the red blood cell core and viscous damping at high cell concentrations. These results demonstrate that network topology modulates margination in ways that single\-channel models cannot capture, with implications for the design of particulate drug carriers and the interpretation of cell transport in vivo.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.18283v1)
-
----
-
-> ### 5. SCOUT: A Robot\-Aware Deployment Framework for Open\-Vocabulary Detection on Resource\-Constrained Mobile Robots
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-11 |
-> | 👤 作者 | Abdul Basit |
->
-> **📄 英文摘要：**
-> Open\-vocabulary detectors \(OVDs\) promise language\-specified object search on mobile robots, but benchmark accuracy alone does not determine whether a model can close the perception\-navigation loop on embedded hardware. We present SCOUT, a robot\-aware deployment framework and evaluation protocol that couples three gates into a deploy/reject decision: open\-vocabulary benchmark performance, embedded runtime/resource feasibility, and closed\-loop robot behavior. The embedded gate measures the physical consequences of perception through detector rate, latency tails, resource use, and perception gap, the distance traveled between semantic updates. SCOUT is instantiated on an AgileX LIMO object\-search stack combining RGB\-D perception, target localization, exploration, and recovery behaviors. Across benchmarks, Unity indoor simulation, Jetson Orin Nano profiling, and 40 real\-robot trials on the AgileX Simulation Table over four object classes, we find that transformer compression that preserves benchmark performance does not imply deployability: OWLv2/OWL\-style FP32 and 10\-layer FP16 variants run at 0.32\-0.39 Hz on the robot, producing 0.52\-0.63 m perception gaps at 0.2 m/s. By contrast, YOLO\-World\-S FP16 reaches 6.67 Hz with 136.9 ms p95 latency and a 3.0 cm perception gap, making it the only evaluated configuration that satisfies the robot\-derived physical deployment gate \(5 Hz/200 ms\). The real\-robot trials separate semantic deployability from navigation robustness: for the configuration that passes SCOUT's gate, residual failures are dominated by collision, immobilization, and timeout events rather than semantic false\-goal selection. These results show that OVD deployment for mobile robots is a robot\-level co\-design problem: model selection must account for perception gap, latency tails, resource envelopes, and downstream navigation failures rather than benchmark accuracy alone.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.18078v1)
 
 ---
 
