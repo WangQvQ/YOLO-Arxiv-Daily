@@ -14,7 +14,21 @@
 
 ## 📑 论文列表
 
-> ### 1. From State Frames to Event Intervals: Anchor\-Free 1D and 2D Heart Sound Localization with Partial\-Span Auditing, Edge Trade\-Offs, and Exploratory Systolic Murmur Probing
+> ### 1. Trail Detection in night sky images on HPC
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-17 |
+> | 👤 作者 | Olivier Parisot |
+>
+> **📄 英文摘要：**
+> Smartphone photography has advanced considerably over the years, particularly in low\-light conditions. With improved sensors, advanced noise reduction and night modes, smartphones can now capture detailed widefield astronomical images, from the Moon to deep sky objects. These innovations have transformed them into pocket telescopes, making astrophotography more accessible than ever. In this paper, we describe AstroSmartphoneDataset, a collection of widefield astronomical images acquired since 2021 using recent smartphones. We demonstrate how this dataset enables the training of Deep Learning models for detecting satellite trails. Specifically, we describe the training and evaluation of models based on different architectures \(YOLO, RET\-DETR\), and we highlight the use of High\-Performance Computing \(HPC\) to parallelize computations, particularly for conducting robustness assessments.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.28171v1)
+
+---
+
+> ### 2. From State Frames to Event Intervals: Anchor\-Free 1D and 2D Heart Sound Localization with Partial\-Span Auditing, Edge Trade\-Offs, and Exploratory Systolic Murmur Probing
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,7 +42,7 @@
 
 ---
 
-> ### 2. Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification
+> ### 3. Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -42,7 +56,7 @@
 
 ---
 
-> ### 3. YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO
+> ### 4. YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -56,7 +70,7 @@
 
 ---
 
-> ### 4. Milliseconds Matter: Pushing YOLO to the Limit for Real\-time Object Detection
+> ### 5. Milliseconds Matter: Pushing YOLO to the Limit for Real\-time Object Detection
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -67,22 +81,6 @@
 > This study focuses on optimizing object detection networks for real\-time performance in edge devices, specifically targeting the YOLO family \(YOLOv5, YOLOv8, and YOLOv10\). Our experiments were structured into three key stages: pre\-processing, model execution, and post\-processing. Notable improvements include manipulations of resize and activation functions, along with transferring max\-class score and index evaluations from the CPU to the NPU. These optimizations significantly accelerate the object detection process with minimal accuracy trade\-offs, enhancing real\-time performance, and making the system more suitable for low\-latency applications, such as security and intelligent transportation systems.
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2612.20960v1)
-
----
-
-> ### 5. Enhancing RT\-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-12 |
-> | 👤 作者 | Thanh\-Thien Nguyen |
->
-> **📄 英文摘要：**
-> In real\-time object detection, convolutional neural networks \(CNNs\) have traditionally dominated the field. Recently, however, RT\-DETR \- a transformer\-based object detection model \- has emerged as a competitor to the CNN\-based YOLO series by tackling limitations introduced by non\-maximum suppression \(NMS\) in YOLO. Despite its strong potential, RT\-DETR requires extensive runtime optimizations, such as conversion to a TensorRT environment, to achieve competitive processing speeds. Additionally, RT\-DETR's scaling approach focuses solely on adjustments within the decoder stage. In this paper, we propose a novel enhancement by integrating Mixture of Experts \(MoE\) and matrix decomposition techniques into RT\-DETR's encoder stage. This enhanced encoder significantly reduces computational complexity while preserving accuracy. Our model achieves a 50% reduction in FLOPs of encoder for a 640x640 input size, with only a minimal 0.4% drop in average precision \(AP\) on the COCO dataset, compared to the original RT\-DETR. The official implementation code of our method is available at https://github.com/quoccuonglqd/RT\-DETR
->
-> **💻 代码链接：** https://github.com/quoccuonglqd/RT-DETR
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.20065v1)
 
 ---
 
