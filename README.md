@@ -14,7 +14,49 @@
 
 ## 📑 论文列表
 
-> ### 1. Trail Detection in night sky images on HPC
+> ### 1. DRDF\-Det: A Mixture\-of\-Experts Architecture for Aerial Object Detection
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-19 |
+> | 👤 作者 | Boqian Wen |
+>
+> **📄 英文摘要：**
+> Object scale and density vary across aerial images and within individual scenes, so recognizing different objects requires different amounts of spatial context. Repeated downsampling expands the receptive field but can erase the edges needed to localize small objects precisely. We present DRDFDet, a new mixture\-of\-experts \(MoE\) architecture for small object detection in aerial images. Its experts share a convolutional chain and produce features at different depths. Our detail\-gated routing module \(DG\-MoE\) selects and mixes two experts at each location. At the finest detection level, the same routing weights control the contribution of P2 detail, which fuzzy memberships for local contrast and semantic support modulate at each location. Mixed aggregation preserves shallow features, and a cross\-scale fusion neck combines feature differences measured before and after routing. DRDF\-Det achieves 34.90% and 46.41% mAP50 on the VisDrone and AI\-TOD validation sets, respectively, exceeding the YOLO\-Master\-N baseline by 5.18 and 7.81 percentage points.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.31905v1)
+
+---
+
+> ### 2. Propose, Refine and Merge: A Cascade for Solar Filament Instance Segmentation
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-18 |
+> | 👤 作者 | Richmond Azumah |
+>
+> **📄 英文摘要：**
+> Solar filaments are thin, faint structures on full\-disk H$α$ images, and the Solar Filament Segmentation Challenge 2026 scores each one as a separate instance with Panoptic Quality \(PQ\). The labels are noisy: one expert scored against the others reaches only PQ 0.344. We describe how our team moved from semantic baselines \(a U\-Net with Dice 0.631 but public PQ 0.23\) to a cascade that separates the three decisions an instance segmenter must make. A YOLO11 model and a native\-resolution U\-Net propose candidates generously; a ResNet\-34 U\-Net refines each candidate's mask from a 5\-channel crop and predicts that mask's IoU; and a score\-ranked merge keeps the best non\-overlapping set. On a 5\-fold out\-of\-fold evaluation over all 707 training images the cascade reaches PQ 0.460 \(95% CI 0.451\-\-0.468\), against 0.421 for YOLO alone, and it is better on all five folds. An analysis of how the masks are ranked shows that, on YOLO proposals, the gain comes from redrawn masks rather than from the predicted IoU, which matters only for the weaker U\-Net proposals and the final merge. The system placed 132nd of 1,458 teams \(private PQ 0.37, public 0.40\); we discuss why validation overestimates the hidden\-test score. Code, weights and an end\-to\-end notebook are public.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.31520v1)
+
+---
+
+> ### 3. Image segmentation under weak supervision with DNNs: New Augmentation Strategy for Analyzing digitized Historical Documents
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-17 |
+> | 👤 作者 | Rubén Martos |
+>
+> **📄 英文摘要：**
+> This paper introduces an Informed Data Augmentation \(IDA\) framework for training deep neural networks under severe annotation constraints in the context of Statistical Codicology. Based on a YOLO instance segmentation architecture, the proposed methodology combines a modular library of object\-aware transformations with a progressive three\-phase data augmentation strategy, incorporating exhaustive augmentation, importance sampling, and entropy\-driven diversification to address both data scarcity and class imbalance. A custom early\-stopping criterion is further introduced to account for the specific requirements of the segmentation task. Experimental analyses investigate training dynamics, the contribution of the successive augmentation phases, and the resulting segmentation performance. Finally, the trained model is applied to a collection of twelve medieval Castilian legal manuscripts to extract quantitative descriptors of document layout, supporting systematic and comparative codicological analysis.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.32396v1)
+
+---
+
+> ### 4. Trail Detection in night sky images on HPC
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,59 +70,17 @@
 
 ---
 
-> ### 2. From State Frames to Event Intervals: Anchor\-Free 1D and 2D Heart Sound Localization with Partial\-Span Auditing, Edge Trade\-Offs, and Exploratory Systolic Murmur Probing
+> ### 5. QDTer: A quantized distilled ternary decomposition for onboard object detection on Nano\-UAVs
 >
 > | 属性 | 内容 |
 > |:---:|:---|
-> | 📅 发布日期 | 2026-12-15 |
-> | 👤 作者 | Aolin Zhou |
+> | 📅 发布日期 | 2026-12-16 |
+> | 👤 作者 | Phu\-Truong Le |
 >
 > **📄 英文摘要：**
-> Portable stethoscopes in community screening record standalone phonocardiogram \(PCG\) audio without synchronized electrocardiograms. Automated analysis therefore requires direct localization of first and second heart sounds \(S1 and S2\) to separate weak systolic murmurs from valve closures. Frame\-wise segmentation scores discrete time bins independently and loses boundary precision at strict intersection\-over\-union \(IoU >= 0.75\). In addition, partial\-span annotations in clinical archives distort full\-recording evaluation. Here we formulate heart sound localization as single\-stage, anchor\-free continuous interval regression across phase\-aligned log\-Mel spectrograms \(2D\-MelRes\-YOLO\) and raw waveforms \(YOLO\-1D\), paired with an exploratory systolic multiple instance learning probe \(MurmurMIL\). On subject\-disjoint CirCor strict\-union windows, 2D\-MelRes\-YOLO and YOLO\-1D\-Res achieve mAP@0.75 scores of 0.6449 and 0.6322. Both models outperform weighted, unweighted, and boundary\-calibrated 2D segmentation \(p < 0.001\) primarily by regressing geometric interval midpoints instead of skewed envelope peaks. Simulated partial\-span masking on PhysioNet/CinC 2016 confirms that 93.7%\-95.8% of detections in unannotated intervals reflect genuine hidden heartbeats. In zero\-shot cross\-center testing, 2D\-MelRes\-YOLO transfers more reliably across unfamiliar stethoscopes \(mAP@0.75 = 0.6303\). By contrast, native 1D detection reduces multiply\-accumulate operations by 7.91x, speeds single\-core Jetson Orin ARM inference by 5.80x, cuts intrinsic tensor memory by 4.24x, and supports systolic murmur probing at 0.8788 AUC.
+> Nano unmanned aerial vehicles \(UAVs\) operate in confined spaces shared with humans, but strict size, weight and power limits force perception onto lightweight companion single\-board computers, where even nano YOLO variants strain memory and latency budgets. We propose Quantized Distilled Ternary Decomposition \(QDTer\), a mixed\-precision scheme that compresses most convolutional kernels to ternary precision and leaves a few precision\-sensitive layers, such as pointwise and DFL layers, at full precision. Each eligible kernel is factorized into a single separable pair of ternary factors, one for the kernel width and one for all remaining dimensions, modulated by a per\-output\-channel scaling vector and optimized with a straight\-through estimator. This avoids the matrix inversion and fragile Hessian\-based coefficient estimation of Binary Quadratic Quantization \(BQQ\). A relational feature\-distillation stage transfers the channel\-correlation structure of a frozen full\-precision teacher to mitigate accuracy loss. At deployment, a reconstruction\-free separable engine executes each decomposed layer as two sequential ternary convolutions without materializing dense kernels. On the nano variants of YOLOv8, YOLOv11 and YOLOv12, QDTer reduces serialized model size by up to 49% \(YOLOv8n\) and achieves up to 2.16x the single\-thread CPU throughput, with an explicit trade\-off between accuracy and resource footprint. Deployed end\-to\-end on a custom\-built nano\-UAV with a Raspberry Pi 5, the compressed detectors reduce peak RAM usage and remain deployable on a single CPU core. QDTer thus provides a practical path for low\-bit object detection on resource\-constrained nano\-UAVs while preserving computational headroom for other onboard autonomy functions.
 >
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.24056v1)
-
----
-
-> ### 3. Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-15 |
-> | 👤 作者 | Gopinath Behera |
->
-> **📄 英文摘要：**
-> Signature verification on cheques is still central to how banks confirm a transaction is legitimate. Despite the rise of digital payments, cheques remain common, especially among corporate and institutional users. Manual verification is slow, depends on the reviewer's judgment, and doesn't hold up when banks process large volumes daily. An automated system that produces consistent, explainable decisions would help. This paper presents a two\-stage framework for cheque signature verification: detection, then verification. The detection stage uses a YOLO\-based object detector trained to locate cheque components \(signature, date, payee, legal amount, courtesy amount\). One risk with this setup is positional bias: the model learns where a field usually appears instead of what it looks like. To prevent that, we trained on ten cheque layouts with fields in different positions, forcing the model to learn each component's visual and semantic features rather than its typical location. Once a signature is detected, we crop it, convert it to RGB, resize it while preserving aspect ratio, and normalise it using ImageNet statistics. A fine\-tuned ResNet50 then classifies it as genuine or forged in a writer\-dependent setup. We also apply XAI methods so decisions come with a visual explanation instead of a black\-box output.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.23970v1)
-
----
-
-> ### 4. YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-14 |
-> | 👤 作者 | Michael Holm |
->
-> **📄 英文摘要：**
-> YOLOEZ is an open\-source, cross\-platform desktop application that provides a complete, no\-code pipeline for developing and deploying YOLO11 \(You Only Look Once\) computer vision models. The application guides users through three independent workflows, including dataset labeling, model training, and inference. All functionality is exposed through a graphical interface built with PyQt5, eliminating the need for command\-line interaction or Python programming. YOLOEZ supports both bounding\-box object detection and polygon\-based instance segmentation tasks, and is distributed as a standalone executable for Windows and Linux that requires no Python installation.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.22727v1)
-
----
-
-> ### 5. Milliseconds Matter: Pushing YOLO to the Limit for Real\-time Object Detection
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-13 |
-> | 👤 作者 | Çağlayan Can Çakırgöz |
->
-> **📄 英文摘要：**
-> This study focuses on optimizing object detection networks for real\-time performance in edge devices, specifically targeting the YOLO family \(YOLOv5, YOLOv8, and YOLOv10\). Our experiments were structured into three key stages: pre\-processing, model execution, and post\-processing. Notable improvements include manipulations of resize and activation functions, along with transferring max\-class score and index evaluations from the CPU to the NPU. These optimizations significantly accelerate the object detection process with minimal accuracy trade\-offs, enhancing real\-time performance, and making the system more suitable for low\-latency applications, such as security and intelligent transportation systems.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.20960v1)
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.32390v1)
 
 ---
 
