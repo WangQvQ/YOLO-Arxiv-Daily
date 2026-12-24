@@ -14,7 +14,21 @@
 
 ## 📑 论文列表
 
-> ### 1. How Stable Are the Baselines? A Reproducibility and Generalization Audit of YOLO Detectors on SCB\-Dataset3\-S
+> ### 1. CarboSAMY: An automated deep\-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images
+>
+> | 属性 | 内容 |
+> |:---:|:---|
+> | 📅 发布日期 | 2026-12-22 |
+> | 👤 作者 | Ethan T. Xiong |
+>
+> **📄 英文摘要：**
+> Transmission electron microscopy \(TEM\) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor\-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on carbon substrates, are especially challenging. Recent advances in machine learning have opened new opportunities for automated image processing. Here, we present CarboSAMY, two\-stage deep\-learning technique combining You Only Look Once \(YOLO\) with the Segment Anything Model for Microscopy \($μ$SAM\) to address these challenges in TEM image analysis. YOLO identifies particle\-containing regions of interest and classifies objects \(e.g., tar balls and aggregates\), after which CarboSAM, a $μ$SAM model fine\-tuned for nanoparticle aggregates, generates binary segmentation masks. CarboSAMY is implemented at two levels, namely CarboSAMY\-agg and CarboSAMY\-pp. CarboSAMY\-agg segments the images at the aggregate level with a mean intersection\-over\-union \(IoU\) score of ~93% on carbon film grids and ~89% on lacey carbon grids. CarboSAMY\-pp segments individual primary particles with a mean bias of 11% in primary particle diameter relative to manual measurements, compared to 40% and 57% for the CHT and SAGE, respectively. The novel 2\-stages workflow appears to be adaptable to other nanoparticle systems with complex morphologies, such as welding fumes and metal oxide nanoparticles, with modest additional training data.
+>
+> 🔗 [阅读论文](http://arxiv.org/abs/2612.37530v1)
+
+---
+
+> ### 2. How Stable Are the Baselines? A Reproducibility and Generalization Audit of YOLO Detectors on SCB\-Dataset3\-S
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -28,7 +42,7 @@
 
 ---
 
-> ### 2. DriveCache: On\-Board Compute Caching for Scalable Vehicular Edge Computing Networks
+> ### 3. DriveCache: On\-Board Compute Caching for Scalable Vehicular Edge Computing Networks
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -42,7 +56,7 @@
 
 ---
 
-> ### 3. Locating the Root Apex and Root\-Filling End on Periapical Radiographs:Heatmap Regression Vs YOLO Baseline
+> ### 4. Locating the Root Apex and Root\-Filling End on Periapical Radiographs:Heatmap Regression Vs YOLO Baseline
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -56,7 +70,7 @@
 
 ---
 
-> ### 4. DRDF\-Det: A Mixture\-of\-Experts Architecture for Aerial Object Detection
+> ### 5. DRDF\-Det: A Mixture\-of\-Experts Architecture for Aerial Object Detection
 >
 > | 属性 | 内容 |
 > |:---:|:---|
@@ -67,20 +81,6 @@
 > Object scale and density vary across aerial images and within individual scenes, so recognizing different objects requires different amounts of spatial context. Repeated downsampling expands the receptive field but can erase the edges needed to localize small objects precisely. We present DRDFDet, a new mixture\-of\-experts \(MoE\) architecture for small object detection in aerial images. Its experts share a convolutional chain and produce features at different depths. Our detail\-gated routing module \(DG\-MoE\) selects and mixes two experts at each location. At the finest detection level, the same routing weights control the contribution of P2 detail, which fuzzy memberships for local contrast and semantic support modulate at each location. Mixed aggregation preserves shallow features, and a cross\-scale fusion neck combines feature differences measured before and after routing. DRDF\-Det achieves 34.90% and 46.41% mAP50 on the VisDrone and AI\-TOD validation sets, respectively, exceeding the YOLO\-Master\-N baseline by 5.18 and 7.81 percentage points.
 >
 > 🔗 [阅读论文](http://arxiv.org/abs/2612.31905v1)
-
----
-
-> ### 5. Propose, Refine and Merge: A Cascade for Solar Filament Instance Segmentation
->
-> | 属性 | 内容 |
-> |:---:|:---|
-> | 📅 发布日期 | 2026-12-18 |
-> | 👤 作者 | Richmond Azumah |
->
-> **📄 英文摘要：**
-> Solar filaments are thin, faint structures on full\-disk H$α$ images, and the Solar Filament Segmentation Challenge 2026 scores each one as a separate instance with Panoptic Quality \(PQ\). The labels are noisy: one expert scored against the others reaches only PQ 0.344. We describe how our team moved from semantic baselines \(a U\-Net with Dice 0.631 but public PQ 0.23\) to a cascade that separates the three decisions an instance segmenter must make. A YOLO11 model and a native\-resolution U\-Net propose candidates generously; a ResNet\-34 U\-Net refines each candidate's mask from a 5\-channel crop and predicts that mask's IoU; and a score\-ranked merge keeps the best non\-overlapping set. On a 5\-fold out\-of\-fold evaluation over all 707 training images the cascade reaches PQ 0.460 \(95% CI 0.451\-\-0.468\), against 0.421 for YOLO alone, and it is better on all five folds. An analysis of how the masks are ranked shows that, on YOLO proposals, the gain comes from redrawn masks rather than from the predicted IoU, which matters only for the weaker U\-Net proposals and the final merge. The system placed 132nd of 1,458 teams \(private PQ 0.37, public 0.40\); we discuss why validation overestimates the hidden\-test score. Code, weights and an end\-to\-end notebook are public.
->
-> 🔗 [阅读论文](http://arxiv.org/abs/2612.31520v1)
 
 ---
 
